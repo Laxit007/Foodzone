@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Pancake",
+    "category": "Desert",
+    "brand": "veg-delight",
+    "price": 399.99,
+    "stock": 40,
+    "description": "Soft, fluffy, and delicious — pancakes are the perfect sweet start to your day.",
+    "image": "../images/pancake.png"
+  },
+  {
+    "id": 2,
+    "name": "PannaCotta",
+    "category": "Desert",
+    "brand": "veg-delight",
+    "price": 149.99,
+    "stock": 30,
+    "image": "../images/PannaCotta.png",
+    "description": "Smooth, creamy, and delicately sweet — panna cotta melts in your mouth with every bite."
+  },
+  {
+    "id": 3,
+    "name": "Smoothie",
+    "category": "juice",
+    "brand": "juice-world",
+    "price": 79.99,
+    "stock": 50,
+    "image": "../images/Smoothie.png",
+    "description": "Fresh, fruity, and refreshing — a smoothie is the perfect blend of taste and energy in one sip."
+  },
+  {
+    "id": 4,
+    "name": "Gelato",
+    "category": "Ice-cream",
+    "brand": "Cooling",
+    "price": 139.99,
+    "stock": 20,
+    "image": "../images/Gelato.png",
+    "description": "Rich, creamy, and ultra-smooth — gelato delivers pure indulgence in every scoop."
+  },
+  {
+    "id": 5,
+    "name": "Panner-Tikka",
+    "category": "Veggie",
+    "brand": "veg-delight",
+    "price": 249.99,
+    "stock": 25,
+    "image": "../images/PannerTikka.png",
+    "description": "Smoky, spicy, and perfectly tender — Paneer Tikka is pure tandoori perfection in every bite."
+  },
+  {
+    "id": 6,
+    "name": "Club-Sandwich",
+    "category": "Fast-food",
+    "brand": "QuickBites",
+    "price": 119.99,
+    "stock": 20,
+    "image": "../images/ClubSandwich.png",
+    "description": "A classic club sandwich layered with turkey, bacon, lettuce, tomato, and mayo on toasted bread."
+  }
+]
